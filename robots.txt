@@ -1,4 +1,4 @@
-# robots.txt — autocalc-optidevis.fr
+# robots.txt — riisalthkraa.github.io/AutoCalc-ACOD
 # RK Développement — 2026
 
 User-agent: *
@@ -21,4 +21,4 @@ User-agent: Google-Extended
 Allow: /
 
 # Sitemap
-Sitemap: https://autocalc-optidevis.fr/sitemap.xml
+Sitemap: https://riisalthkraa.github.io/AutoCalc-ACOD/sitemap.xml

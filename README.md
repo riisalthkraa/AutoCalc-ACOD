@@ -2,7 +2,7 @@
 
 Site vitrine d'**AutoCalc OptiDevis v3.5.0**, logiciel de devis et facturation pour artisans et PME du batiment.
 
-**URL :** [autocalc-optidevis.fr](https://autocalc-optidevis.fr)
+**URL :** [riisalthkraa.github.io/AutoCalc-ACOD](https://riisalthkraa.github.io/AutoCalc-ACOD/)
 
 ---
 
@@ -103,7 +103,7 @@ SITE AutoCalc-ACOD/
 - **Font Awesome 6.4.0**
 - **Google Fonts** (Inter)
 - **GitHub Pages** (hebergement)
-- Domaine personnalise via `CNAME`
+- Domaine personnalise via `CNAME` (non utilise pour le moment)
 
 ---
 
@@ -111,7 +111,7 @@ SITE AutoCalc-ACOD/
 
 Le site est deploye automatiquement via **GitHub Pages** sur la branche `main`.
 
-Domaine : `autocalc-optidevis.fr`
+Domaine : `riisalthkraa.github.io/AutoCalc-ACOD`
 
 ---
 
